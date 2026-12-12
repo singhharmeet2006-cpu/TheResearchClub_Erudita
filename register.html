@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register and abstracts | Erudita</title>
+  <meta name="description" content="How to register for Erudita and where to submit an abstract." />
+  <meta property="og:title" content="Register and abstracts | Erudita" />
+  <meta property="og:description" content="How to register for Erudita and where to submit an abstract." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/config.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div class="topbar"><div class="wrap">
+    <span><span data-config="dateText">February 2027</span> · Bangalore</span>
+    <span>Research Club, Department of Psychology, CHRIST (Deemed to be University)</span>
+  </div></div>
+  <header class="site-header"><div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" />Erudita</a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
+      <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="tracks.html">Tracks</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="register.html" aria-current="page">Abstracts</a>
+      <a class="btn" href="register.html" data-link="registrationUrl">Register</a>
+    </nav>
+  </div></header>
+
+  <main>
+  <section class="page-title"><div class="wrap">
+    <span class="eyebrow">Register</span>
+    <h1>Register and submit an abstract</h1>
+    <p class="lead">Registration and abstract submission each have their own form.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="reg-grid">
+      <article class="reg-card" id="register">
+        <h3>Registration</h3>
+        <p>Sign up to attend Erudita, whether or not you are presenting.</p>
+        <div class="soon" data-unless="registrationUrl">The registration form will be linked here soon.</div>
+        <a class="btn" href="#" data-link="registrationUrl" data-when="registrationUrl">Open registration form</a>
+      </article>
+      <article class="reg-card" id="abstracts">
+        <h3>Abstract submission</h3>
+        <p>To present a paper or a poster, submit an abstract under one of the three <a href="tracks.html">tracks</a>.</p>
+        <div class="soon" data-unless="abstractUrl">The abstract submission form will be linked here soon.</div>
+        <a class="btn" href="#" data-link="abstractUrl" data-when="abstractUrl">Open submission form</a>
+      </article>
+    </div>
+    <p class="note" data-when="email">Questions? Write to <a data-mail href="#"></a>.</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <b>Erudita <span data-config="dateText">February 2027</span></b>
+        <p>A two-day student research conference organised by the Research Club, Department of Psychology, CHRIST (Deemed to be University), Bangalore.</p>
+      </div>
+      <div>
+        <b>Pages</b>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tracks.html">Tracks</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="register.html">Register and abstracts</a></li>
+        </ul>
+      </div>
+      <div>
+        <b>Contact</b>
+        <p data-when="email"><a data-mail href="#"></a></p>
+        <p data-unless="email">Contact details will be added here.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2027 Research Club, Department of Psychology, CHRIST (Deemed to be University), Bangalore</div>
+  </div></footer>
+</body>
+</html>
