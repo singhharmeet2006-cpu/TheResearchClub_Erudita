@@ -51,6 +51,8 @@
   /* the client's own logos */
   .nav__logo img.brand-mark { height: 36px; width: 36px; }
   .nav__logo img.brand-tile { height: 44px; width: 44px; border-radius: var(--r-md); }
+  .nav__logo img.brand-word { height: 24px; width: auto; }
+  .footer .nav__logo img.brand-word { height: 28px; }
   .brand-seal { display: block; width: 88px; height: 88px; border-radius: 50%; }
   /* coral buttons are too light for the focus ring on the blush ground: the ring takes the ink */
   :focus-visible { outline-color: var(--ink); }
@@ -75,6 +77,11 @@
     #register .frame--photo { height: auto; min-height: 0; aspect-ratio: 4 / 3; margin-top: var(--s-7); }
     #subthemes .rows > li { padding-block: 10px; }
     .nav__logo img.brand-mark { height: 30px; width: 30px; }
+    .nav__logo img.brand-word { height: 20px; }
+  }
+  @media (max-width: 359px) {
+    .nav__logo img.brand-mark { height: 26px; width: 26px; }
+    .nav__logo img.brand-word { height: 15px; }
   }
 </style>
 </head>
@@ -95,7 +102,7 @@
       <div class="nav__item"><a class="nav__link" href="#abstracts">Abstracts</a></div>
       <div class="nav__item"><a class="nav__link" href="#about">About</a></div>
     </nav>
-    <a class="nav__logo" href="#top"><img class="brand-mark" src="assets/brand/erudita-mark.png" alt="" width="36" height="36">Erudita</a>
+    <a class="nav__logo" href="#top"><img class="brand-mark" src="assets/brand/erudita-mark.png" alt="" width="36" height="36"><img class="brand-word" src="assets/brand/erudita-word-plum.png" alt="Erudita" width="79" height="24"></a>
     <div class="nav__actions">
       <a class="btn btn--primary" href="#register">Register for Erudita</a>
     </div>
@@ -348,7 +355,7 @@
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><img class="brand-tile" src="assets/brand/erudita-tile.png" alt="" width="44" height="44">Erudita</a>
+          <a class="nav__logo" href="#top"><img class="brand-tile" src="assets/brand/erudita-tile.png" alt="" width="44" height="44"><img class="brand-word" src="assets/brand/erudita-word-blush.png" alt="Erudita" width="92" height="28"></a>
           <p class="footer__lede">The student conference of the Research Club, Department of Psychology, CHRIST.</p>
         </div>
         <div class="span-2 footer__col"><h3>Conference</h3><ul><li><a href="#tracks">Tracks</a></li><li><a href="#schedule">Schedule</a></li></ul></div>
